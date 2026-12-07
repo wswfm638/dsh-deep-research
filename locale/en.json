@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Deep research",
+    "description": "Adds deep_search, deep_fetch, and deep_crawl for the agent: fused results across Bing, Marginalia, and 360 with deep paging, freshness and site filters, plus academic literature, Hacker News, npm, and Stack Overflow indexes; clean Markdown extraction of up to five pages per call; and site mapping or crawling through robots.txt, sitemaps, RSS/Atom feeds, and the link graph, honoring robots.txt. Queries and page reads travel directly from this machine to public search engines and websites; nothing local is uploaded. Turning the plugin off removes the three tools."
+  }
+}

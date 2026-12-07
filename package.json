@@ -1,0 +1,29 @@
+{
+  "name": "@local/deep-research",
+  "version": "1.1.1",
+  "private": true,
+  "description": "Deep retrieval tools: multi-engine search with deep paging, clean page extraction, site sitemap/feed discovery and bounded crawling, plus academic, discussion, package and Q&A indexes",
+  "license": "MIT",
+  "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "cordis", "search", "research", "crawler"],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

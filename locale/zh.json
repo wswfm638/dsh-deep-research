@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "深度检索",
+    "description": "为智能体新增 deep_search、deep_fetch、deep_crawl 三项能力：融合 Bing、Marginalia、360 的多引擎检索，支持翻页、时效与站内过滤，并可检索学术论文、Hacker News、npm 与 Stack Overflow 索引；一次调用可把最多五个网页抽取为整洁的 Markdown；还能借助 robots.txt、sitemap、RSS/Atom 与站内链接摸清整站结构或有界遍历站点。所有查询与网页抓取都由本机直接发往公开搜索引擎和网站，不上传任何本地内容。关闭插件后这三个工具随之移除。"
+  }
+}

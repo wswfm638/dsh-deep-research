@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Deep research">
+  <defs>
+    <linearGradient id="dr-lens" x1="8" y1="7" x2="26" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5c9bff"/>
+      <stop offset="1" stop-color="#1e56c8"/>
+    </linearGradient>
+    <linearGradient id="dr-handle" x1="23" y1="22" x2="31" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2f6ee0"/>
+      <stop offset="1" stop-color="#153f9c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="15.8" cy="15.2" r="8.6" fill="none" stroke="url(#dr-lens)" stroke-width="2.8"/>
+  <path d="M22.2 21.6 28.9 28.3" fill="none" stroke="url(#dr-handle)" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M15.8 10.8v6.9" fill="none" stroke="#2f6ee0" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M12.4 14.8 15.8 18.3l3.4-3.5" fill="none" stroke="#2f6ee0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

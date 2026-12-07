@@ -1,0 +1,4 @@
+- insert:
+    - id: deep-research
+      name: '@local/deep-research'
+      config: {}
